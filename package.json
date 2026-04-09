@@ -1,0 +1,38 @@
+{
+  "name": "tryonfy-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for TryOnfy - AI virtual try-on platform for clothes, hairstyles, and accessories",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "tryonfy-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "tryonfy",
+    "virtual-try-on",
+    "ai",
+    "fashion",
+    "hairstyle",
+    "clothes"
+  ],
+  "author": "TryOnfy",
+  "license": "MIT",
+  "homepage": "https://tryonfy.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/blasfin-finance/tryonfy-mcp-server"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "typescript": "^5.8.3"
+  }
+}
